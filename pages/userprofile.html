@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil de Usuario | TodoMaster</title>
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="../assets/css/userprofile.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Hint.css (para mensajes flotantes) -->
+  <link href="https://cdn.jsdelivr.net/npm/hint.css@2.7.0/hint.min.css" rel="stylesheet">
+
+  <!-- Fuente opcional -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="body" id="body">
+
+  <!-- Pantalla de carga -->
+  <div id="loading" style="display: none;">
+    <div class="loader">
+      <video class="loader2" autoplay muted loop>
+        <source src="../assets/website-images/istockphoto-1300261742-640_adpp_is.mp4" type="video/mp4">
+        <source src="../assets/website-images/istockphoto-1300261742-640_adpp_is.mp4" type="video/ogg">
+        Tu navegador no soporta el video.
+      </video>
+      <p class="text-center mt-3">Cargando tu perfil...</p>
+    </div>
+  </div>
+
+  <!-- Contenedor principal -->
+  <div class="container mt-5" id="container">
+    <div class="text-center mb-4">
+      <h1 class="fw-bold">Perfil de Usuario</h1>
+      <p class="text-muted">Gestiona tu información personal y tus preferencias</p>
+    </div>
+
+    <!-- Perfil del usuario (rellenado por JS) -->
+    <div id="userProfileContent" class="text-center">
+      <!-- Aquí se insertará dinámicamente el perfil mediante userProfile.js -->
+    </div>
+
+    <!-- Botón de eliminar perfil -->
+    <div class="text-center mt-5">
+      <button type="button" class="btn btn-danger delUserProfile hint--bottom hint--rounded"
+        aria-label="Eliminar perfil" id="delUserProfile">
+        🗑️ Eliminar perfil de usuario
+      </button>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="text-center mt-5 mb-3 text-muted">
+    © 2025 TodoMaster. Todos los derechos reservados.
+  </footer>
+
+  <!-- Script principal -->
+  <script src="../assets/js/userProfile.js"></script>
+
+</body>
+</html>

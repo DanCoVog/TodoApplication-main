@@ -1,0 +1,167 @@
+/* 🌐 Fondo general */
+body {
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(rgba(0, 47, 108, 0.6), rgba(0, 47, 108, 0.6)),
+              url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1470&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #0b1e3f;
+}
+
+/* 🧱 Contenedor principal */
+.fullpage {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 📝 Formulario de inicio */
+.signup {
+  width: 480px;
+  min-height: 470px;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+  margin-top: 160px;
+  padding: 35px 30px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease-in-out;
+}
+
+.signup:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* 🧩 Logo */
+.logo-title {
+  font-size: 32px;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.logo-title i {
+  color: #00a8ff;
+  font-size: 36px;
+  vertical-align: middle;
+}
+
+/* 🖊️ Título */
+.create-h1 {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  color: #0b3d91;
+  margin-bottom: 30px;
+}
+
+/* 📧 Inputs */
+#emailinput, #passinput {
+  margin-top: 20px;
+  width: 100%;
+}
+
+input[type=email],
+input[type=password] {
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  transition: all 0.3s ease;
+}
+
+input[type=email]:focus,
+input[type=password]:focus {
+  border-color: #0094ff;
+  box-shadow: 0 0 8px rgba(0, 148, 255, 0.3);
+}
+
+/* 🧠 Recordar / Olvidó contraseña */
+.remember-forgot-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.remember-p {
+  color: #0056b3;
+  font-size: 14px;
+}
+
+.forgot-p {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.forgot-p:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+
+/* 🔘 Botón */
+.submit-signup {
+  margin-top: 30px;
+  width: 100%;
+  height: 45px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.submit-signup:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 148, 255, 0.3);
+}
+
+/* 🔗 Enlace de registro */
+.signin-link {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+.signin-link a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.signin-link a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* 📱 Responsive */
+@media screen and (max-width: 600px) {
+  .signup {
+    width: 90%;
+    margin-top: 100px;
+    padding: 25px;
+  }
+
+  .logo-title {
+    font-size: 28px;
+    margin-top: 60px;
+  }
+
+  .create-h1 {
+    font-size: 20px;
+  }
+
+  .submit-signup {
+    height: 42px;
+  }
+}
